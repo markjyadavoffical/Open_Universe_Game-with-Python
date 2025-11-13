@@ -24,7 +24,7 @@ class MultiShaders(Screen):
     def __init__(self):
         print("---------------------------------------------------------------------")
         print(BANNER)
-
+        print("Project : https://github.com/markjyadavoffical/Open_Universe_Game-with-Python.git")
         if ESP:
             print("Starting Engine...")
         else:
